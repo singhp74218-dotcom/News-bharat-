@@ -1,0 +1,6 @@
+{
+  "name": "Bharat News Studio",
+  "description": "Create your own news channel. Generate expert Hindi/English breaking news scripts using Gemini AI, read from a smooth customizable teleprompter, and run high-engagement simulated live broadcasts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
